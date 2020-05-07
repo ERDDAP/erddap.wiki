@@ -3,7 +3,7 @@ ERDDAP (the Environmental Research Division's Data Access Program) is a data ser
 [See ERDDAP in action.](http://coastwatch.pfeg.noaa.gov/erddap/index.html)
 
 One file is missing from the GitHub version of the code because it is too big. To get it, go to 
-[http://aws.amazon.com/sdk-for-java/](http://aws.amazon.com/sdk-for-java/), download the latest SDK v1.11, and save it in tomcat/webapps/erddap/WEB-INF/lib as aws-java-sdk.jar .
+[https://aws.amazon.com/sdk-for-java/](https://aws.amazon.com/sdk-for-java/), download the latest SDK v1.11, and save it in tomcat/webapps/erddap/WEB-INF/lib as aws-java-sdk.jar .
 
 ## Tag Naming Convention for Commits
 Public releases will have a tag (e.g., v1.38).

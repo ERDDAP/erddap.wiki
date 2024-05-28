@@ -6,4 +6,4 @@ ERDDAP (the Environmental Research Division's Data Access Program) is an open so
 Public releases will have a tag (e.g., v1.38).
 
 ## Programmer's Guide
-See the [ERDDAP Programmer's Guide](https://coastwatch.pfeg.noaa.gov/erddap/download/setup.html#programmersGuide) for guidance on working on this project.
+See the [ERDDAP Programmer's Guide](https://erddap.github.io/setup.html#programmersGuide) for guidance on working on this project.
